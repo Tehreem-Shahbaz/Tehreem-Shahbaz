@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**Tehreem-Shahbaz/Tehreem-Shahbaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<Hi there, I'm Tehreem Shahbaz 👋
 
-Here are some ideas to get you started:
+✨ About Me
+- 🌱 I'm currently learning Web Development
+- 💻 I love to learn new coding skills
+- 🎯 My goal is to become a Professional Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Skills
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+📫 How to reach me:
+- GitHub: github.com/Tehreem-Shahbaz
+
+Thanks for visiting my profile! 💖
+
