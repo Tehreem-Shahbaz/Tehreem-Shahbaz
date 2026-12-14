@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<Hi there, I'm Tehreem Shahbaz 👋
+Hi there, I'm Tehreem Shahbaz 👋
 
 ✨ About Me
 - 🌱 I'm currently learning Web Development
